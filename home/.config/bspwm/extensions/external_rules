@@ -11,6 +11,10 @@ case "$title:$class:$instance" in
     *共有しています*::)
         echo "hidden=on sticky=on"
         ;;
+    # firefox screen sharing widget
+    Firefox*:firefox:Browser)
+        echo "hidden=on sticky=on"
+        ;;
     # runelite launcher loading window
     "RuneLite Launcher":*runelite*:*)
         echo "state=floating"
@@ -22,6 +26,16 @@ case "$title:$class:$instance" in
     # bolt launcher
     "Bolt Launcher":bolt-launcher:bolt)
         echo "state=floating"
+        ;;
+    # maplestory
+    MapleStory:steam_app_default:steam_app_default)
+        echo "state=pseudo_tiled"
+        ;;
+    "Nexon Updater":steam_app_default:steam_app_default)
+        echo "state=floating"
+        ;;
+    "":steam_app_default:steam_app_default)
+        echo "hidden=on"
         ;;
     # master duel
     "masterduel":*steam*:*)
