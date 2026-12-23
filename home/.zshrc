@@ -31,7 +31,7 @@ alias sudo='sudo -E'
 alias diff='diff --color=auto'
 alias xclip='xclip -selection clipboard'
 alias ncmpcpp='ncmpcpp --config $HOME/.config/ncmpcpp/config --bindings $HOME/.config/ncmpcpp/bindings'
-alias aichat='aichat -r default -s'
+alias gl-dl='gallery-dl -D $PWD'
 
 # Aliases (programs)
 alias j='z'
